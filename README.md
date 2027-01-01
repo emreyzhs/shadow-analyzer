@@ -1,6 +1,6 @@
 # WoW Forever Shadow Priest Analyzer
 
-Reviews Shadow Priest play from Warcraft Logs reports. Paste a report from forever.warcraftlogs.com, pick a player and a fight, and go.
+Reviews Shadow Priest play from Warcraft Logs reports. Paste a report from forever.warcraftlogs.com, pick a player and a fight, and go. The Review tab also shows what your lost casts went to, like mechanics, moves or standing still, with a small map of each move.
 
 The site can use a shared Warcraft Logs key, kept in `key.txt`. Visitors can also use their own key, which stays in their own browser.
 
